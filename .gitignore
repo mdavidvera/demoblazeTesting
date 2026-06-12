@@ -17,3 +17,8 @@ venv.bak/
 
 #Allure
 allure-results/
+allure-report/
+
+# Cache
+.pytest_cache/
+__pycache__/

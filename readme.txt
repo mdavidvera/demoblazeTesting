@@ -12,6 +12,9 @@ Desarrollado en Python 3.12 dentro del IDE de Jetbrains Pycharm
 3. En el terminal correr el comando para las pruebas
 > pytest
 
+4. Generar repote de allure
+> allure generate allure-results -o allure-report --clean
+
 4. En un CMD con la ruta dentro del proyecto correr para visualizar el dashboard:
 > allure serve allure
 
