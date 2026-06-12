@@ -1,0 +1,5 @@
+1. El las pruebas del proceso de compra no existieron errores críticos en la interacción con la interfaz de usuario, sin embargo, los formularios
+pueden mejorar agregando validaciones de ingreso en los campos.
+
+2. Las pruebas de API existión un error en en la respuesta dentro del escenario donde un usuario se debería registrar correctamente, ya que no existe
+un mensaje de respuesta.
